@@ -1,0 +1,101 @@
+vehicle_id,engine_temp_c,oil_level_pct,battery_health_pct,brake_pad_wear_pct,coolant_level_pct,vibration_level_mm_s,repair_type
+VH-001,104,32,78,68,44,4.8,Engine Service
+VH-002,91,77,88,23,58,2.0,No repair required
+VH-003,98,41,65,72,39,6.1,Oil change
+VH-004,113,22,54,81,33,7.3,Full Service
+VH-005,89,83,91,19,72,1.8,No repair required
+VH-006,101,29,62,74,40,5.9,Oil change
+VH-007,94,61,84,26,55,2.4,No repair required
+VH-008,109,34,57,79,36,7.1,Engine Service
+VH-009,96,52,73,64,48,3.9,Brake pad service
+VH-010,88,69,89,21,60,2.2,No repair required
+VH-011,102,38,66,77,41,6.6,Oil change
+VH-012,93,56,82,30,63,3.0,No repair required
+VH-013,115,25,51,83,29,7.8,Engine Service
+VH-014,95,58,79,27,57,2.1,No repair required
+VH-015,99,43,60,71,38,5.7,Brake pad service
+VH-016,87,81,92,22,70,1.9,No repair required
+VH-017,108,33,55,80,34,7.4,Oil change
+VH-018,92,63,85,28,59,2.8,No repair required
+VH-019,111,28,58,76,32,6.9,Engine Service
+VH-020,90,72,87,24,61,2.5,No repair required
+VH-021,103,36,67,75,42,6.4,Oil change
+VH-022,94,55,83,31,64,3.2,No repair required
+VH-023,112,27,53,82,30,7.6,Engine Service
+VH-024,89,75,90,20,69,2.0,No repair required
+VH-025,101,40,59,73,37,5.5,Brake pad service
+VH-026,88,78,93,18,71,1.7,No repair required
+VH-027,110,31,56,78,35,6.8,Engine Service
+VH-028,93,60,86,25,62,2.3,No repair required
+VH-029,107,30,54,79,33,6.7,Oil change
+VH-030,87,82,92,21,68,1.8,No repair required
+VH-031,114,26,50,84,28,8.0,Engine Service
+VH-032,91,64,87,29,56,2.9,No repair required
+VH-033,108,35,57,77,34,6.3,Oil change
+VH-034,94,59,81,26,58,2.1,No repair required
+VH-035,104,42,63,72,39,5.8,Brake pad service
+VH-036,88,80,94,19,67,1.7,No repair required
+VH-037,113,23,52,83,31,7.9,Engine Service
+VH-038,92,66,85,27,60,2.6,No repair required
+VH-039,109,33,55,78,36,6.4,Oil change
+VH-040,90,74,90,22,69,1.9,No repair required
+VH-041,102,39,64,74,41,5.6,Brake pad service
+VH-042,95,57,82,32,62,3.4,No repair required
+VH-043,111,29,58,80,30,7.2,Engine Service
+VH-044,88,79,91,20,70,1.8,No repair required
+VH-045,100,45,61,73,38,5.4,Brake pad service
+VH-046,87,84,95,17,72,1.5,No repair required
+VH-047,115,24,52,85,29,8.1,Engine Service
+VH-048,93,65,86,28,57,2.7,No repair required
+VH-049,107,32,56,76,33,6.0,Oil change
+VH-050,89,77,93,20,71,1.7,No repair required
+VH-051,118,21,49,88,27,8.4,Engine Service
+VH-052,92,67,85,30,58,2.6,No repair required
+VH-053,110,30,55,82,35,6.9,Oil change
+VH-054,94,62,83,27,59,2.4,No repair required
+VH-055,105,37,60,74,40,5.7,Brake pad service
+VH-056,87,83,95,18,70,1.6,No repair required
+VH-057,113,25,53,80,33,7.8,Engine Service
+VH-058,91,64,86,26,61,2.2,No repair required
+VH-059,108,34,57,78,36,6.5,Oil change
+VH-060,88,76,92,20,69,1.8,No repair required
+VH-061,103,41,63,75,42,5.9,Brake pad service
+VH-062,95,56,82,30,62,3.1,No repair required
+VH-063,112,28,54,83,31,7.5,Engine Service
+VH-064,90,75,90,23,68,2.3,No repair required
+VH-065,101,38,59,72,39,5.2,Brake pad service
+VH-066,87,82,95,19,71,1.5,No repair required
+VH-067,116,24,52,84,29,8.2,Engine Service
+VH-068,92,66,84,27,60,2.7,No repair required
+VH-069,109,33,56,79,35,6.6,Oil change
+VH-070,89,78,93,21,70,1.7,No repair required
+VH-071,119,22,50,86,26,8.3,Engine Service
+VH-072,93,62,85,29,59,2.5,No repair required
+VH-073,110,29,54,81,34,7.0,Oil change
+VH-074,94,60,82,27,58,2.0,No repair required
+VH-075,104,42,62,73,40,5.6,Brake pad service
+VH-076,87,84,94,18,69,1.6,No repair required
+VH-077,112,26,53,79,32,7.7,Engine Service
+VH-078,91,65,84,29,61,2.4,No repair required
+VH-079,108,34,58,77,35,6.4,Oil change
+VH-080,89,77,92,22,70,1.9,No repair required
+VH-081,102,40,64,74,41,5.8,Brake pad service
+VH-082,96,57,83,31,62,3.3,No repair required
+VH-083,112,28,55,82,30,7.4,Engine Service
+VH-084,88,79,90,20,69,1.8,No repair required
+VH-085,100,44,60,72,38,5.3,Brake pad service
+VH-086,87,82,94,19,71,1.6,No repair required
+VH-087,115,23,51,83,28,8.1,Engine Service
+VH-088,93,66,86,27,60,2.6,No repair required
+VH-089,107,33,57,78,36,6.2,Oil change
+VH-090,88,75,92,21,69,1.8,No repair required
+VH-091,103,39,63,74,42,5.5,Brake pad service
+VH-092,95,58,82,30,63,3.0,No repair required
+VH-093,112,28,54,81,31,7.6,Engine Service
+VH-094,90,76,90,23,68,2.0,No repair required
+VH-095,101,41,59,72,39,5.3,Brake pad service
+VH-096,87,83,95,18,71,1.5,No repair required
+VH-097,117,25,53,84,28,8.0,Engine Service
+VH-098,92,64,85,27,60,2.4,No repair required
+VH-099,108,34,56,78,36,6.3,Oil change
+VH-100,89,78,93,20,70,1.8,No repair required
